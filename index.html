@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Levergon — AI Video Ads, Meta Ads &amp; AI Automation for Service Businesses</title>
+  <meta name="description" content="Levergon builds AI video creatives, Meta Ads campaigns, and sub-60-second AI booking systems for high-ticket service businesses across the USA, Canada, Australia, and Switzerland." />
+  <meta property="og:title" content="Levergon — AI Video Ads, Meta Ads & AI Automation" />
+  <meta property="og:description" content="Turn ad spend into booked calls with custom AI video creatives, targeted Meta Ads, and automated lead qualification." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://levergon.com/" />
+  <meta name="theme-color" content="#080C14" />
+  <link rel="icon" type="image/jpeg" href="levergon-logo.jpg" />
+
+  <!-- Google Fonts: Space Grotesk (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- PASTE MICROSOFT CLARITY TRACKING SCRIPT HERE WHEN READY -->
+
+  <style>
+    :root {
+      --bg-obsidian: #080C14;
+      --bg-surface: #0F1624;
+      --bg-surface-elevated: #141D30;
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(148, 163, 184, 0.28);
+
+      /* Brand accents (@levergon) */
+      --cyan: #00F0FF;
+      --cyan-soft: #6CEEFF;
+      --cyan-tint: rgba(0, 240, 255, 0.09);
+      --meta-blue: #2962FF;
+      --meta-blue-hover: #1E4FD6;
+      --violet: #8B27FF;
+      --violet-soft: #B680FF;
+      --violet-tint: rgba(139, 39, 255, 0.12);
+
+      /* Eye-friendly text tokens */
+      --text-heading: #FFFFFF;
+      --text-body: #CBD5E1;
+      --text-muted: #94A3B8;
+
+      --danger: #F87171;
+      --danger-tint: rgba(248, 113, 113, 0.08);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --max-w: 1160px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-obsidian);
+      color: var(--text-body);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background-color: var(--bg-obsidian);
+      color: var(--text-body);
+      overflow-x: hidden;
+      position: relative;
+      min-height: 100vh;
+    }
+
+    /* Tactile matte dotted grid background (flat, no sci-fi glow) */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image: radial-gradient(rgba(148, 163, 184, 0.13) 1px, transparent 1px);
+      background-size: 28px 28px;
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.25) 60%, rgba(0, 0, 0, 0.6));
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.25) 60%, rgba(0, 0, 0, 0.6));
+    }
+
+    /* Subtle fine matte paper-grain texture */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    main, header, footer {
+      position: relative;
+      z-index: 2;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--text-heading);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Keyword highlights — balanced contrast, easy on the eyes */
+    .hl-cyan {
+      color: var(--cyan-soft);
+    }
+
+    .hl-blue {
+      color: #6B9BFF;
+    }
+
+    .hl-violet {
+      color: var(--violet-soft);
+    }
+
+    .hl-mark {
+      color: var(--cyan-soft);
+      background-color: var(--cyan-tint);
+      padding: 0.08em 0.36em;
+      border-radius: 4px;
+      border-bottom: 1px solid rgba(0, 240, 255, 0.35);
+      font-weight: 500;
+    }
+
+    /* Buttons (flat matte, crisp borders) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      line-height: 1;
+      padding: 14px 22px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.12s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--meta-blue);
+      color: #FFFFFF;
+      border-color: var(--meta-blue);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--meta-blue-hover);
+      border-color: var(--meta-blue-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-surface);
+      color: var(--text-heading);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-surface-elevated);
+      border-color: var(--cyan-soft);
+      color: var(--cyan-soft);
+    }
+
+    .btn-sm {
+      padding: 10px 16px;
+      font-size: 0.875rem;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(8, 12, 20, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+      color: var(--text-heading);
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-body);
+      transition: color 0.16s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--cyan-soft);
+    }
+
+    /* Geometric flat matte ribbon bands (supporting motif) */
+    .ribbon-bar {
+      display: flex;
+      height: 4px;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .ribbon-bar span:nth-child(1) { flex: 1; background-color: var(--cyan); opacity: 0.85; }
+    .ribbon-bar span:nth-child(2) { flex: 1.2; background-color: var(--meta-blue); }
+    .ribbon-bar span:nth-child(3) { flex: 0.8; background-color: var(--violet); opacity: 0.9; }
+
+    /* Section spacing & typography */
+    section {
+      padding: 88px 0;
+      position: relative;
+    }
+
+    .section-border {
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan-soft);
+      background-color: var(--cyan-tint);
+      border: 1px solid rgba(0, 240, 255, 0.25);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 44px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.85rem, 3.6vw, 2.55rem);
+      margin-bottom: 14px;
+    }
+
+    .section-head p {
+      color: var(--text-body);
+      font-size: 1.05rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 80px 0 72px;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-content {
+      max-width: 780px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5.2vw, 3.75rem);
+      font-weight: 700;
+      line-height: 1.08;
+      margin-bottom: 22px;
+    }
+
+    .hero-sub {
+      font-size: clamp(1.02rem, 1.8vw, 1.18rem);
+      color: var(--text-body);
+      max-width: 640px;
+      margin-bottom: 32px;
+      line-height: 1.65;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 44px;
+    }
+
+    /* Matte angled ribbon graphic in hero right/background (pure flat shapes) */
+    .hero-ribbon-art {
+      display: none;
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .trust-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .trust-label {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-heading);
+    }
+
+    .trust-sub {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Comparison Cards */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    .matte-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .matte-card.featured {
+      background-color: var(--bg-surface-elevated);
+      border-color: rgba(41, 98, 255, 0.45);
+    }
+
+    .card-top-ribbon {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background-color: var(--meta-blue);
+    }
+
+    .card-top-ribbon.muted {
+      background-color: rgba(248, 113, 113, 0.5);
+    }
+
+    .card-top-ribbon.cyan { background-color: var(--cyan); }
+    .card-top-ribbon.violet { background-color: var(--violet); }
+
+    .card-kicker {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .card-kicker.danger { color: var(--danger); }
+    .card-kicker.cyan { color: var(--cyan-soft); }
+    .card-kicker.blue { color: #6B9BFF; }
+    .card-kicker.violet { color: var(--violet-soft); }
+
+    .matte-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+    }
+
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.96rem;
+      color: var(--text-body);
+    }
+
+    .icon-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .icon-badge.bad {
+      background-color: var(--danger-tint);
+      color: var(--danger);
+      border: 1px solid rgba(248, 113, 113, 0.3);
+    }
+
+    .icon-badge.good {
+      background-color: var(--cyan-tint);
+      color: var(--cyan-soft);
+      border: 1px solid rgba(0, 240, 255, 0.35);
+    }
+
+    /* 3-Pillar Grid */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .pillar-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pillar-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .pillar-card p {
+      font-size: 0.94rem;
+      color: var(--text-body);
+    }
+
+    .ownership-note {
+      margin-top: 24px;
+      padding: 16px 20px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--cyan);
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      color: var(--text-body);
+    }
+
+    /* Portfolio / Live System Builds */
+    .demos-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .demo-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .video-wrap {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%; /* 16:9 aspect ratio */
+      background-color: #05080F;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .video-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .demo-body {
+      padding: 22px 24px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 4px;
+    }
+
+    .tag-cyan {
+      color: var(--cyan-soft);
+      background-color: var(--cyan-tint);
+      border: 1px solid rgba(0, 240, 255, 0.25);
+    }
+
+    .tag-blue {
+      color: #82ACFF;
+      background-color: rgba(41, 98, 255, 0.14);
+      border: 1px solid rgba(41, 98, 255, 0.35);
+    }
+
+    .tag-violet {
+      color: var(--violet-soft);
+      background-color: var(--violet-tint);
+      border: 1px solid rgba(139, 39, 255, 0.35);
+    }
+
+    .demo-body h3 {
+      font-size: 1.18rem;
+      line-height: 1.3;
+    }
+
+    .demo-body p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .demo-link {
+      margin-top: auto;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--cyan-soft);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .demo-link:hover {
+      text-decoration: underline;
+    }
+
+    .demo-placeholder {
+      background-color: rgba(15, 22, 36, 0.65);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 14px;
+      min-height: 300px;
+    }
+
+    .demo-placeholder h3 {
+      font-size: 1.25rem;
+    }
+
+    .demo-placeholder p {
+      font-size: 0.94rem;
+      color: var(--text-body);
+    }
+
+    /* Industries Interactive Tabs */
+    .region-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .region-label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    .region-pill {
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--text-heading);
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .tabs-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 14px;
+    }
+
+    .tab-btn {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-body);
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text-heading);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--meta-blue);
+      border-color: var(--meta-blue);
+      color: #FFFFFF;
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .niche-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .niche-item {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-heading);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .niche-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    .niche-dot.blue { background-color: var(--meta-blue); }
+    .niche-dot.violet { background-color: var(--violet); }
+
+    /* Tally Demo Form Section */
+    .demo-form-layout {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .form-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .form-points li {
+      display: flex;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: var(--text-body);
+    }
+
+    .tally-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px 24px 12px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Process 3 Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .step-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      position: relative;
+    }
+
+    .step-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .step-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+    }
+
+    .step-card p {
+      font-size: 0.94rem;
+      color: var(--text-body);
+    }
+
+    /* Final CTA Banner */
+    .cta-box {
+      background-color: var(--bg-surface-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 48px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-box::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--cyan) 0%, var(--meta-blue) 52%, var(--violet) 100%);
+    }
+
+    .cta-copy {
+      max-width: 600px;
+    }
+
+    .cta-copy h2 {
+      font-size: clamp(1.7rem, 3vw, 2.2rem);
+      margin-bottom: 10px;
+    }
+
+    .cta-copy p {
+      color: var(--text-body);
+      font-size: 1rem;
+    }
+
+    .cta-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .cta-email {
+      font-size: 0.88rem;
+      color: var(--cyan-soft);
+      font-weight: 500;
+    }
+
+    .cta-email:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border-subtle);
+      background-color: #06090F;
+      padding: 48px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 32px;
+      margin-bottom: 32px;
+    }
+
+    .footer-brand p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 12px;
+      max-width: 340px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-heading);
+      margin-bottom: 14px;
+    }
+
+    .footer-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .footer-list a:hover {
+      color: var(--cyan-soft);
+    }
+
+    .social-row {
+      display: flex;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-body);
+      transition: border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .social-btn:hover {
+      border-color: var(--cyan-soft);
+      color: var(--cyan-soft);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .legal-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .legal-links a:hover {
+      color: var(--cyan-soft);
+    }
+
+    /* Desktop visual ribbon accent */
+    @media (min-width: 980px) {
+      .hero-grid {
+        grid-template-columns: 1.35fr 0.65fr;
+      }
+
+      .hero-ribbon-art {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        align-items: flex-end;
+      }
+
+      .ribbon-card {
+        width: 100%;
+        max-width: 340px;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--radius-md);
+        padding: 18px 20px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .ribbon-card::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 4px;
+      }
+
+      .ribbon-card.r-cyan::before { background-color: var(--cyan); }
+      .ribbon-card.r-blue::before { background-color: var(--meta-blue); }
+      .ribbon-card.r-violet::before { background-color: var(--violet); }
+
+      .ribbon-card .rc-step {
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--text-muted);
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      .ribbon-card .rc-title {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 1.04rem;
+        font-weight: 700;
+        color: var(--text-heading);
+      }
+
+      .ribbon-card .rc-desc {
+        font-size: 0.84rem;
+        color: var(--text-body);
+        margin-top: 2px;
+      }
+
+      .ribbon-card:nth-child(2) { margin-right: 18px; }
+      .ribbon-card:nth-child(3) { margin-right: 36px; }
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+      }
+
+      .compare-grid,
+      .pillars-grid,
+      .demos-grid,
+      .demo-form-layout,
+      .steps-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .trust-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .cta-box {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 36px 24px;
+      }
+
+      section {
+        padding: 64px 0;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .hero {
+        padding: 52px 0 48px;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .trust-strip {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .matte-card {
+        padding: 24px 20px;
+      }
+
+      .tally-card {
+        padding: 16px 12px 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Levergon Home">
+        <!-- Upload your original Levergon logo file named levergon-logo.jpg beside index.html -->
+        <img src="levergon-logo.jpg" alt="Levergon emblem" class="brand-logo" onerror="this.style.display='none'" />
+        <span>LEVERGON</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#system">System</a></li>
+          <li><a href="#demos">Live Builds</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#process">Process</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="btn btn-primary btn-sm"
+        data-cal-link="josephibitomi/audit"
+        data-cal-namespace="audit"
+        data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+      >
+        Book Growth Audit
+      </button>
+    </div>
+    <div class="ribbon-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+  </header>
+
+  <main id="top">
+
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>USA &bull; Canada &bull; Australia &bull; Switzerland</span>
+            </div>
+
+            <h1>
+              AI Video Ads That <span class="hl-cyan">Stop the Scroll.</span><br />
+              AI Systems That <span class="hl-blue">Book the Call.</span>
+            </h1>
+
+            <p class="hero-sub">
+              Levergon installs a single <span class="hl-mark">ad-to-appointment system</span> for high-ticket service businesses: custom AI video creatives grab local buyers, Meta Ads drive targeted traffic, and instant AI automation qualifies and schedules leads before they go cold.
+            </p>
+
+            <div class="hero-actions">
+              <button
+                type="button"
+                class="btn btn-primary"
+                data-cal-link="josephibitomi/audit"
+                data-cal-namespace="audit"
+                data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+              >
+                Book a Growth Audit
+              </button>
+              <a href="#demo" class="btn btn-secondary">
+                Request Live System Demo &darr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Clean flat matte geometric pipeline visual (desktop) -->
+          <div class="hero-ribbon-art" aria-hidden="true">
+            <div class="ribbon-card r-cyan">
+              <span class="rc-step">01 &bull; The Hook</span>
+              <div class="rc-title">AI Video Ad Creatives</div>
+              <div class="rc-desc">Fast ad angle testing without booking a film crew.</div>
+            </div>
+            <div class="ribbon-card r-blue">
+              <span class="rc-step">02 &bull; The Traffic</span>
+              <div class="rc-title">Targeted Meta Ads</div>
+              <div class="rc-desc">Direct-response campaigns aimed at local buyers.</div>
+            </div>
+            <div class="ribbon-card r-violet">
+              <span class="rc-step">03 &bull; The Closer</span>
+              <div class="rc-title">Sub-60s AI Follow-Up</div>
+              <div class="rc-desc">Automated intake, qualification &amp; calendar booking.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trust-strip">
+          <div class="trust-item">
+            <span class="trust-label">3-in-1 Growth Engine</span>
+            <span class="trust-sub">Creatives, ads &amp; backend aligned</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-label">Rapid Speed-to-Lead</span>
+            <span class="trust-sub">Automated outreach &amp; intake flows</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-label">Client-Owned Assets</span>
+            <span class="trust-sub">Built directly inside your accounts</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-label">24 High-Ticket Trades</span>
+            <span class="trust-sub">Home, medical, legal &amp; real estate</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. The Problem vs. The System -->
+    <section id="system" class="section-border">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Why Standard Ads Fail</span>
+          <h2>Stop Paying for Leads That <span class="hl-cyan">Slip Through the Cracks.</span></h2>
+          <p>
+            Most agencies run ads and toss spreadsheets over the fence. When follow-up takes hours and creative gets stale, ad spend evaporates. We unify acquisition and follow-up into one reliable loop.
+          </p>
+        </div>
+
+        <div class="compare-grid">
+          <div class="matte-card">
+            <div class="card-top-ribbon muted"></div>
+            <span class="card-kicker danger">The Leaky Bucket</span>
+            <h3>Fragmented Marketing</h3>
+            <ul class="check-list">
+              <li>
+                <span class="icon-badge bad">&times;</span>
+                <span>Static or tired ad creatives that prospects scroll straight past.</span>
+              </li>
+              <li>
+                <span class="icon-badge bad">&times;</span>
+                <span>Incoming inquiries wait hours for a callback—by then they call a competitor.</span>
+              </li>
+              <li>
+                <span class="icon-badge bad">&times;</span>
+                <span>Unworked estimates and missed phone calls quietly drain paid traffic ROI.</span>
+              </li>
+              <li>
+                <span class="icon-badge bad">&times;</span>
+                <span>Ad buyers blame your sales team; your team blames lead quality.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="matte-card featured">
+            <div class="card-top-ribbon"></div>
+            <span class="card-kicker cyan">The Levergon System</span>
+            <h3>Full-Funnel AI Acquisition</h3>
+            <ul class="check-list">
+              <li>
+                <span class="icon-badge good">&check;</span>
+                <span>Fresh <span class="hl-cyan">AI video ad variations</span> built for fast hook and angle testing.</span>
+              </li>
+              <li>
+                <span class="icon-badge good">&check;</span>
+                <span>Targeted <span class="hl-blue">Meta Ads</span> focused on real service-area buyers, not vanity clicks.</span>
+              </li>
+              <li>
+                <span class="icon-badge good">&check;</span>
+                <span><span class="hl-violet">Automated AI intake</span>, lead capture, quote recovery, and booking.</span>
+              </li>
+              <li>
+                <span class="icon-badge good">&check;</span>
+                <span>One accountable pipeline connecting every ad click straight to your calendar.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="card-top-ribbon cyan"></div>
+            <span class="pillar-num hl-cyan">01</span>
+            <h3>AI Video Production</h3>
+            <p>Direct-response video ad concepts, scripts, and visual variations engineered to capture attention without expensive on-site shoots.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="card-top-ribbon"></div>
+            <span class="pillar-num hl-blue">02</span>
+            <h3>Meta Ads Management</h3>
+            <p>Geo-targeted Facebook and Instagram lead campaigns built around clear local offers, tracking, and ongoing creative rotation.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="card-top-ribbon violet"></div>
+            <span class="pillar-num hl-violet">03</span>
+            <h3>AI Automation &amp; Booking</h3>
+            <p>Speed-to-lead workflows, AI receptionists, quote recovery sequences, and calendar sync that catch inquiries day and night.</p>
+          </div>
+        </div>
+
+        <div class="ownership-note">
+          <strong style="color:#FFFFFF;">100% Ownership Guarantee:</strong> Your Meta Ad account, video creative files, CRM data, and automation workflows are built inside <em>your</em> accounts. You never get locked into a black-box agency platform.
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Portfolio & Live System Builds -->
+    <section id="demos" class="section-border">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Proof of Execution</span>
+          <h2>Live System Builds &amp; <span class="hl-blue">Workflow Walkthroughs.</span></h2>
+          <p>
+            See our backend architecture in action before we ever work together. These working builds demonstrate how leads are captured, qualified, and followed up automatically.
+          </p>
+        </div>
+
+        <div class="demos-grid">
+          <!-- Video 1: AI-Powered Speed-to-Lead Automation System -->
+          <article class="demo-card">
+            <div class="video-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/wbKBnNZc5g0?rel=0"
+                title="AI-Powered Speed-to-Lead Automation System"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="demo-body">
+              <span class="tag tag-cyan">Speed-to-Lead System</span>
+              <h3>AI-Powered Speed-to-Lead Automation System</h3>
+              <p>Live walkthrough of an automated intake and instant response workflow built to engage incoming inquiries before they cool off.</p>
+              <a class="demo-link" href="https://youtu.be/wbKBnNZc5g0" target="_blank" rel="noopener noreferrer">
+                Watch on YouTube &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Video 2: Contractor Automation System Part 1 -->
+          <article class="demo-card">
+            <div class="video-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/enx749fbF-M?rel=0"
+                title="Contractor Automation System: AI Receptionist, Lead Capture & Quote Recovery Part 1"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="demo-body">
+              <span class="tag tag-blue">Contractor System &bull; Part 1</span>
+              <h3>Contractor Automation System: AI Receptionist, Lead Capture &amp; Quote Recovery</h3>
+              <p>Part 1 covering automated front-desk inquiry handling and structured lead capture designed for local service contractors.</p>
+              <a class="demo-link" href="https://youtu.be/enx749fbF-M" target="_blank" rel="noopener noreferrer">
+                Watch on YouTube &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Video 3: Contractor Automation System Part 2 -->
+          <article class="demo-card">
+            <div class="video-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/Uesv32gs8eo?rel=0"
+                title="Contractor Automation System: AI Receptionist, Lead Capture & Quote Recovery Part 2"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="demo-body">
+              <span class="tag tag-violet">Contractor System &bull; Part 2</span>
+              <h3>Contractor Automation System: AI Receptionist, Lead Capture &amp; Quote Recovery</h3>
+              <p>Part 2 showing automated follow-up and quote recovery flows built to bring unclosed estimates back to the booking calendar.</p>
+              <a class="demo-link" href="https://youtu.be/Uesv32gs8eo" target="_blank" rel="noopener noreferrer">
+                Watch on YouTube &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Expandable slot for upcoming builds -->
+          <!-- TO ADD A NEW PROJECT: Copy one <article class="demo-card"> block above, paste here, and update the YouTube ID, tag, title, and description. -->
+          <article class="demo-placeholder">
+            <span class="tag tag-cyan">More Builds Coming Soon</span>
+            <h3>AI Video Ad Samples &amp; New Industry Systems</h3>
+            <p>Additional automation builds and custom AI video ad creatives are actively being added to this showcase. Want to see how this architecture maps onto your specific trade or service area?</p>
+            <button
+              type="button"
+              class="btn btn-secondary btn-sm"
+              data-cal-link="josephibitomi/audit"
+              data-cal-namespace="audit"
+              data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+            >
+              Request a Custom Walkthrough &rarr;
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Target Industries (24 Niches in 3 Clean Tabs) -->
+    <section id="industries" class="section-border">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Who We Build For</span>
+          <h2>Specialized for <span class="hl-violet">High-Ticket Service</span> Markets.</h2>
+          <p>
+            Every workflow and ad script is built around high-value appointments where losing a single missed call or slow lead costs thousands in revenue.
+          </p>
+        </div>
+
+        <div class="region-row">
+          <span class="region-label">Serving:</span>
+          <span class="region-pill">United States</span>
+          <span class="region-pill">Canada</span>
+          <span class="region-pill">Australia</span>
+          <span class="region-pill">Switzerland</span>
+        </div>
+
+        <div class="tabs-nav" role="tablist" aria-label="Target Industry Categories">
+          <button
+            class="tab-btn"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-home"
+            id="tab-home"
+            type="button"
+          >
+            Home Services &amp; Restoration (20)
+          </button>
+          <button
+            class="tab-btn"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-medical"
+            id="tab-medical"
+            type="button"
+          >
+            Aesthetic Medical &amp; Dental (2)
+          </button>
+          <button
+            class="tab-btn"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-legal"
+            id="tab-legal"
+            type="button"
+          >
+            Legal &amp; Luxury Real Estate (2)
+          </button>
+        </div>
+
+        <div id="panel-home" class="tab-panel active" role="tabpanel" aria-labelledby="tab-home">
+          <div class="niche-grid">
+            <div class="niche-item"><span class="niche-dot"></span>HVAC</div>
+            <div class="niche-item"><span class="niche-dot"></span>Water Damage Restoration</div>
+            <div class="niche-item"><span class="niche-dot"></span>Roofing Contractors</div>
+            <div class="niche-item"><span class="niche-dot"></span>Plumbing Contractors</div>
+            <div class="niche-item"><span class="niche-dot"></span>Electrical Contractors</div>
+            <div class="niche-item"><span class="niche-dot"></span>Tree Service</div>
+            <div class="niche-item"><span class="niche-dot"></span>Garage Door Companies</div>
+            <div class="niche-item"><span class="niche-dot"></span>Septic Services</div>
+            <div class="niche-item"><span class="niche-dot"></span>Mold Remediation</div>
+            <div class="niche-item"><span class="niche-dot"></span>Fire Damage Restoration</div>
+            <div class="niche-item"><span class="niche-dot"></span>Foundation Repair</div>
+            <div class="niche-item"><span class="niche-dot"></span>Pest Control</div>
+            <div class="niche-item"><span class="niche-dot"></span>Crawl-Space Encapsulation</div>
+            <div class="niche-item"><span class="niche-dot"></span>Drainage &amp; Waterproofing</div>
+            <div class="niche-item"><span class="niche-dot"></span>Wildlife Removal</div>
+            <div class="niche-item"><span class="niche-dot"></span>Chimney Services</div>
+            <div class="niche-item"><span class="niche-dot"></span>Gutter Contractors</div>
+            <div class="niche-item"><span class="niche-dot"></span>Generator Installation</div>
+            <div class="niche-item"><span class="niche-dot"></span>Water Treatment</div>
+            <div class="niche-item"><span class="niche-dot"></span>Irrigation Contractors</div>
+          </div>
+        </div>
+
+        <div id="panel-medical" class="tab-panel" role="tabpanel" aria-labelledby="tab-medical">
+          <div class="niche-grid">
+            <div class="niche-item"><span class="niche-dot blue"></span>Cosmetic / Plastic Surgeons &amp; Med Spas</div>
+            <div class="niche-item"><span class="niche-dot blue"></span>Cosmetic Dentists &amp; High-End Orthodontists</div>
+          </div>
+        </div>
+
+        <div id="panel-legal" class="tab-panel" role="tabpanel" aria-labelledby="tab-legal">
+          <div class="niche-grid">
+            <div class="niche-item"><span class="niche-dot violet"></span>High-Asset Family Law / Divorce Attorneys</div>
+            <div class="niche-item"><span class="niche-dot violet"></span>Luxury Real Estate Agents &amp; Brokers</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Lead Intake / Demo Form (Tally.so) -->
+    <section id="demo" class="section-border">
+      <div class="container">
+        <div class="demo-form-layout">
+          <div>
+            <span class="eyebrow"><span class="eyebrow-dot"></span>Quick Intake</span>
+            <h2>Get a Tailored <span class="hl-cyan">System Breakdown</span> for Your Trade.</h2>
+            <p style="margin-top: 14px; color: var(--text-body);">
+              Prefer to start without a call? Share your business details here. Your submission routes directly to <strong style="color:#FFFFFF;">Joseph@levergon.com</strong>, and we will reply with how AI video ads, Meta Ads, and automated follow-up fit your specific market.
+            </p>
+
+            <ul class="form-points">
+              <li>
+                <span class="icon-badge good">&check;</span>
+                <span>No spam sequences or pushy cold scripts.</span>
+              </li>
+              <li>
+                <span class="icon-badge good">&check;</span>
+                <span>Clear breakdown of missed-lead leaks and ad creative angles for your niche.</span>
+              </li>
+              <li>
+                <span class="icon-badge good">&check;</span>
+                <span>Ready to talk right away? Use <strong style="color:#FFFFFF;">Book Growth Audit</strong> for a live Google Meet slot.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tally-card">
+            <div class="card-top-ribbon cyan"></div>
+            <iframe
+              data-tally-src="https://tally.so/embed/q5BOJ7?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+              loading="lazy"
+              width="100%"
+              height="682"
+              frameborder="0"
+              marginheight="0"
+              marginwidth="0"
+              title="Levergon Speed-to-Lead Demo"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. How It Works (3 Steps) -->
+    <section id="process" class="section-border">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Deployment Process</span>
+          <h2>From First Call to <span class="hl-blue">Live Pipeline</span> in 3 Steps.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num hl-cyan">01</span>
+            <h3>Growth Audit</h3>
+            <p>We review your target service area, current offers, ad presence, and where inbound inquiries or quotes are stalling today.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num hl-blue">02</span>
+            <h3>System Build</h3>
+            <p>We produce your initial AI video ad creatives, configure your Meta lead campaign, and wire your automated follow-up and booking flows inside your accounts.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num hl-violet">03</span>
+            <h3>Launch &amp; Optimize</h3>
+            <p>Campaigns go live. We track cost per qualified lead, refresh creative hooks, and keep your automated intake running smoothly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Bottom CTA Banner -->
+    <section style="padding-top: 20px; padding-bottom: 88px;">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-copy">
+            <h2>Ready to Automate Your <span class="hl-cyan">Lead-to-Booking</span> Loop?</h2>
+            <p>Book a Growth Audit to map out custom AI video creatives, Meta Ads, and backend automation tailored to your service business.</p>
+          </div>
+          <div class="cta-buttons">
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-cal-link="josephibitomi/audit"
+              data-cal-namespace="audit"
+              data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+            >
+              Book a Growth Audit
+            </button>
+            <a class="cta-email" href="mailto:Joseph@levergon.com">Joseph@levergon.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand" aria-label="Levergon Home">
+            <img src="levergon-logo.jpg" alt="Levergon emblem" class="brand-logo" onerror="this.style.display='none'" />
+            <span>LEVERGON</span>
+          </a>
+          <p>
+            AI automation workflows, AI video production, and Meta Ads management built for high-ticket service businesses across the USA, Canada, Australia, and Switzerland.
+          </p>
+          <div class="social-row">
+            <a class="social-btn" href="https://www.linkedin.com/in/josephibitomi/" target="_blank" rel="noopener noreferrer" aria-label="Levergon on LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+            </a>
+            <a class="social-btn" href="https://www.instagram.com/joseph.levergon/" target="_blank" rel="noopener noreferrer" aria-label="Levergon on Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-list">
+            <li><a href="#system">The Growth System</a></li>
+            <li><a href="#demos">Live Builds</a></li>
+            <li><a href="#industries">Target Industries</a></li>
+            <li><a href="#demo">Quick Intake</a></li>
+            <li><a href="#process">Process</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Direct Contact</h4>
+          <ul class="footer-list">
+            <li><a href="mailto:Joseph@levergon.com">Joseph@levergon.com</a></li>
+            <li><a href="https://cal.com/josephibitomi/audit" target="_blank" rel="noopener noreferrer">cal.com/josephibitomi/audit</a></li>
+            <li><a href="https://www.linkedin.com/in/josephibitomi/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a></li>
+            <li><a href="https://www.instagram.com/joseph.levergon/" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Levergon. All rights reserved.</span>
+        <div class="legal-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="privacy.html#terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Industry Tabs -->
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.tab-btn');
+      var panels = document.querySelectorAll('.tab-panel');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var targetId = tab.getAttribute('aria-controls');
+          tabs.forEach(function (t) { t.setAttribute('aria-selected', 'false'); });
+          panels.forEach(function (p) { p.classList.remove('active'); });
+          tab.setAttribute('aria-selected', 'true');
+          var targetPanel = document.getElementById(targetId);
+          if (targetPanel) targetPanel.classList.add('active');
+        });
+      });
+    })();
+  </script>
+
+  <!-- Tally.so Embed Script -->
+  <script>
+    var d = document,
+      w = "https://tally.so/widgets/embed.js",
+      v = function () {
+        if (typeof Tally !== "undefined") {
+          Tally.loadEmbeds();
+        } else {
+          d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function (e) {
+            try {
+              if (/^https?:$/.test(new URL(e.dataset.tallySrc, d.baseURI).protocol)) {
+                e.src = e.dataset.tallySrc;
+              }
+            } catch (r) {}
+          });
+        }
+      };
+    if (typeof Tally !== "undefined") {
+      v();
+    } else if (d.querySelector('script[src="' + w + '"]') == null) {
+      var s = d.createElement("script");
+      s.src = w;
+      s.onload = v;
+      s.onerror = v;
+      d.body.appendChild(s);
+    }
+  </script>
+
+  <!-- Cal.com Floating Popup & Element-Click Embed Script -->
+  <script type="text/javascript">
+    (function (C, A, L) {
+      let p = function (a, ar) { a.q.push(ar); };
+      let d = C.document;
+      C.Cal = C.Cal || function () {
+        let cal = C.Cal;
+        let ar = arguments;
+        if (!cal.loaded) {
+          cal.ns = {};
+          cal.q = cal.q || [];
+          d.head.appendChild(d.createElement("script")).src = A;
+          cal.loaded = true;
+        }
+        if (ar[0] === L) {
+          const api = function () { p(api, arguments); };
+          const namespace = ar[1];
+          api.q = api.q || [];
+          if (typeof namespace === "string") {
+            cal.ns[namespace] = cal.ns[namespace] || api;
+            p(cal.ns[namespace], ar);
+            p(cal, ["initNamespace", namespace]);
+          } else {
+            p(cal, ar);
+          }
+          return;
+        }
+        p(cal, ar);
+      };
+    })(window, "https://app.cal.com/embed/embed.js", "init");
+
+    Cal("init", "audit", { origin: "https://app.cal.com" });
+    Cal.config = Cal.config || {};
+    Cal.config.forwardQueryParams = true;
+
+    Cal.ns.audit("floatingButton", {
+      calLink: "josephibitomi/audit",
+      buttonText: "Book Audit",
+      buttonColor: "#2962FF",
+      buttonTextColor: "#FFFFFF",
+      config: {
+        layout: "month_view",
+        useSlotsViewOnSmallScreen: "true"
+      }
+    });
+
+    Cal.ns.audit("ui", {
+      theme: "dark",
+      styles: { branding: { brandColor: "#2962FF" } },
+      hideEventTypeDetails: false,
+      layout: "month_view"
+    });
+  </script>
+
+</body>
+</html>
