@@ -1123,7 +1123,7 @@ src="https://www.facebook.com/tr?id=1736406081186094&ev=PageView&noscript=1"
         </ul>
       </nav>
 
-      <a href="/audit/
+      <a href="/audit/"
         class="btn btn-primary btn-sm"
       >
         Book Growth Audit
@@ -1379,15 +1379,12 @@ src="https://www.facebook.com/tr?id=1736406081186094&ev=PageView&noscript=1"
             <span class="tag tag-cyan">More Builds Coming Soon</span>
             <h3>AI Video Ad Samples &amp; New Industry Systems</h3>
             <p>Additional automation builds and custom AI video ad creatives are actively being added to this showcase. Want to see how this architecture maps onto your specific trade or service area?</p>
-            <button
-              type="button"
+                        <a
+              href="/audit/"
               class="btn btn-secondary btn-sm"
-              data-cal-link="josephibitomi/audit"
-              data-cal-namespace="audit"
-              data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
             >
               Request a Custom Walkthrough &rarr;
-            </button>
+            </a>
           </article>
         </div>
       </div>
@@ -1567,15 +1564,13 @@ src="https://www.facebook.com/tr?id=1736406081186094&ev=PageView&noscript=1"
             <p>Book a Growth Audit to map out custom AI video creatives, Meta Ads, and backend automation tailored to your service business.</p>
           </div>
           <div class="cta-buttons">
-            <button
-              type="button"
-              class="btn btn-primary"
-              data-cal-link="josephibitomi/audit"
-              data-cal-namespace="audit"
-              data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
-            >
-              Book a Growth Audit
-            </button>
+            <a
+  href="/audit/"
+  class="btn btn-primary"
+>
+  Book a Growth Audit
+</a>
+
             <a class="cta-email" href="mailto:Joseph@levergon.com">Joseph@levergon.com</a>
           </div>
         </div>
@@ -1625,7 +1620,7 @@ src="https://www.facebook.com/tr?id=1736406081186094&ev=PageView&noscript=1"
           <h4>Direct Contact</h4>
           <ul class="footer-list">
             <li><a href="mailto:Joseph@levergon.com">Joseph@levergon.com</a></li>
-            <li><a href="https://cal.com/josephibitomi/audit" target="_blank" rel="noopener noreferrer">cal.com/josephibitomi/audit</a></li>
+            <li><a href="/audit/">levergon.com/audit/</a></li>
             <li><a href="https://www.linkedin.com/in/josephibitomi/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a></li>
             <li><a href="https://www.instagram.com/joseph.levergon/" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a></li>
           </ul>
@@ -1688,59 +1683,13 @@ src="https://www.facebook.com/tr?id=1736406081186094&ev=PageView&noscript=1"
     }
   </script>
 
-  <!-- Cal.com Floating Popup & Element-Click Embed Script -->
-  <script type="text/javascript">
-    (function (C, A, L) {
-      let p = function (a, ar) { a.q.push(ar); };
-      let d = C.document;
-      C.Cal = C.Cal || function () {
-        let cal = C.Cal;
-        let ar = arguments;
-        if (!cal.loaded) {
-          cal.ns = {};
-          cal.q = cal.q || [];
-          d.head.appendChild(d.createElement("script")).src = A;
-          cal.loaded = true;
-        }
-        if (ar[0] === L) {
-          const api = function () { p(api, arguments); };
-          const namespace = ar[1];
-          api.q = api.q || [];
-          if (typeof namespace === "string") {
-            cal.ns[namespace] = cal.ns[namespace] || api;
-            p(cal.ns[namespace], ar);
-            p(cal, ["initNamespace", namespace]);
-          } else {
-            p(cal, ar);
-          }
-          return;
-        }
-        p(cal, ar);
-      };
-    })(window, "https://app.cal.com/embed/embed.js", "init");
-
-    Cal("init", "audit", { origin: "https://app.cal.com" });
-    Cal.config = Cal.config || {};
-    Cal.config.forwardQueryParams = true;
-
-    Cal.ns.audit("floatingButton", {
-      calLink: "josephibitomi/audit",
-      buttonText: "Book Audit",
-      buttonColor: "#2962FF",
-      buttonTextColor: "#FFFFFF",
-      config: {
-        layout: "month_view",
-        useSlotsViewOnSmallScreen: "true"
-      }
-    });
-
-    Cal.ns.audit("ui", {
-      theme: "dark",
-      styles: { branding: { brandColor: "#2962FF" } },
-      hideEventTypeDetails: false,
-      layout: "month_view"
-    });
-  </script>
-
+  <a
+  href="/audit/"
+  class="btn btn-primary"
+  style="position: fixed; right: 20px; bottom: 20px; z-index: 50; border-radius: 999px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);"
+>
+  Book Audit
+</a>
+  
 </body>
 </html>
